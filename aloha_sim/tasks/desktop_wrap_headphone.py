@@ -103,7 +103,7 @@ class DesktopWrapHeadphone(desktop.Desktop):
     if freejoint:
       freejoint.remove()
 
-    additional_joints = 19 * 4  # 19 capsule links for cable
+    additional_joints = 19 * 3  # 19 unpinned flex vertices
     extra_qpos = np.zeros((7 + additional_joints,))
 
     scene_key = self.root_entity.mjcf_model.find('key', 'neutral_pose')
@@ -159,6 +159,29 @@ class DesktopWrapHeadphone(desktop.Desktop):
               cable_geom_ids,
           )
       )
+    if not cable_oobbs and physics.model.nflexedge > 0:
+      r = float(physics.model.flex_radius[0])
+      for e in range(physics.model.nflexedge):
+        v0, v1 = physics.model.flex_edge[e]
+        p0 = physics.data.flexvert_xpos[v0]
+        p1 = physics.data.flexvert_xpos[v1]
+        diff = p1 - p0
+        length = float(np.linalg.norm(diff))
+        rot = np.array([1.0, 0.0, 0.0, 0.0])
+        if length > 0:
+          u = diff / length
+          if u[2] < -0.999999:
+            rot = np.array([0.0, 1.0, 0.0, 0.0])
+          else:
+            rot = np.array([1.0 + u[2], -u[1], u[0], 0.0])
+            rot /= np.linalg.norm(rot)
+        cable_oobbs.append(
+            oobb_utils.Oobb(
+                position=0.5 * (p0 + p1),
+                rotation=rot,
+                half_extents=np.array([r, r, 0.5 * length + r]),
+            )
+        )
 
     top_oobbs = []
     for top_oobb in TOP_OOBB:

@@ -24,19 +24,6 @@ No additional restrictions: You may not apply legal terms or technological measu
 
   <compiler assetdir="meshes" texturedir="materials/textures"/>
 
-  <extension>
-    <plugin plugin="mujoco.elasticity.cable">
-      <instance name="composite">
-        <config key="twist" value="1e2"/>
-        <config key="bend" value="4e1"/>
-      </instance>
-    </plugin>
-  </extension>
-
-  <custom>
-    <text name="composite_" data="rope_"/>
-  </custom>
-
   <asset>
     <texture type="2d" name="texture" file="texture.png"/>
     <material name="texture" texture="texture"/>
@@ -137,125 +124,17 @@ No additional restrictions: You may not apply legal terms or technological measu
       </body>
 
       <body name="cable_body" pos="0 0 0.3">
-        <body name="B_first" pos="0.015 -0.02 -0.2" quat="0 -0.707107 0 0.707107">
-          <joint name="J_first" pos="0 0 0" type="ball" group="3" actuatorfrclimited="false" damping="0.001"/>
-          <geom name="G0" size="0.0045 0.0197368" pos="0.0197368 0 0" quat="0.707107 0 -0.707107 0" type="capsule" friction="0.1 0.001 0.001" rgba="0 0 0 1"/>
-          <site name="S_first" pos="0 0 0" group="3"/>
-          <plugin instance="composite"/>
-          <body name="B_1" pos="0.0394737 0 0">
-            <joint name="J_1" pos="0 0 0" type="ball" group="3" actuatorfrclimited="false" damping="0.001"/>
-            <geom name="G1" size="0.0045 0.0197368" pos="0.0197368 0 0" quat="0.707107 0 -0.707107 0" type="capsule" friction="0.1 0.001 0.001" rgba="0 0 0 1"/>
-            <plugin instance="composite"/>
-            <body name="B_2" pos="0.0394737 0 0">
-              <joint name="J_2" pos="0 0 0" type="ball" group="3" actuatorfrclimited="false" damping="0.001"/>
-              <geom name="G2" size="0.0045 0.0197368" pos="0.0197368 0 0" quat="0.707107 0 -0.707107 0" type="capsule" friction="0.1 0.001 0.001" rgba="0 0 0 1"/>
-              <plugin instance="composite"/>
-              <body name="B_3" pos="0.0394737 0 0">
-                <joint name="J_3" pos="0 0 0" type="ball" group="3" actuatorfrclimited="false" damping="0.001"/>
-                <geom name="G3" size="0.0045 0.0197368" pos="0.0197368 0 0" quat="0.707107 0 -0.707107 0" type="capsule" friction="0.1 0.001 0.001" rgba="0 0 0 1"/>
-                <plugin instance="composite"/>
-                <body name="B_4" pos="0.0394737 0 0">
-                  <joint name="J_4" pos="0 0 0" type="ball" group="3" actuatorfrclimited="false" damping="0.001"/>
-                  <geom name="G4" size="0.0045 0.0197368" pos="0.0197368 0 0" quat="0.707107 0 -0.707107 0" type="capsule" friction="0.1 0.001 0.001" rgba="0 0 0 1"/>
-                  <plugin instance="composite"/>
-                  <body name="B_5" pos="0.0394737 0 0">
-                    <joint name="J_5" pos="0 0 0" type="ball" group="3" actuatorfrclimited="false" damping="0.001"/>
-                    <geom name="G5" size="0.0045 0.0197368" pos="0.0197368 0 0" quat="0.707107 0 -0.707107 0" type="capsule" friction="0.1 0.001 0.001" rgba="0 0 0 1"/>
-                    <plugin instance="composite"/>
-                    <body name="B_6" pos="0.0394737 0 0">
-                      <joint name="J_6" pos="0 0 0" type="ball" group="3" actuatorfrclimited="false" damping="0.001"/>
-                      <geom name="G6" size="0.0045 0.0197368" pos="0.0197368 0 0" quat="0.707107 0 -0.707107 0" type="capsule" friction="0.1 0.001 0.001" rgba="0 0 0 1"/>
-                      <plugin instance="composite"/>
-                      <body name="B_7" pos="0.0394737 0 0">
-                        <joint name="J_7" pos="0 0 0" type="ball" group="3" actuatorfrclimited="false" damping="0.001"/>
-                        <geom name="G7" size="0.0045 0.0197368" pos="0.0197368 0 0" quat="0.707107 0 -0.707107 0" type="capsule" friction="0.1 0.001 0.001" rgba="0 0 0 1"/>
-                        <plugin instance="composite"/>
-                        <body name="B_8" pos="0.0394737 0 0">
-                          <joint name="J_8" pos="0 0 0" type="ball" group="3" actuatorfrclimited="false" damping="0.001"/>
-                          <geom name="G8" size="0.0045 0.0197368" pos="0.0197368 0 0" quat="0.707107 0 -0.707107 0" type="capsule" friction="0.1 0.001 0.001" rgba="0 0 0 1"/>
-                          <plugin instance="composite"/>
-                          <body name="B_9" pos="0.0394737 0 0">
-                            <joint name="J_9" pos="0 0 0" type="ball" group="3" actuatorfrclimited="false" damping="0.001"/>
-                            <geom name="G9" size="0.0045 0.0197369" pos="0.0197369 0 0" quat="0.707107 0 -0.707107 0" type="capsule" friction="0.1 0.001 0.001" rgba="0 0 0 1"/>
-                            <plugin instance="composite"/>
-                            <body name="B_10" pos="0.0394737 0 0">
-                              <joint name="J_10" pos="0 0 0" type="ball" group="3" actuatorfrclimited="false" damping="0.001"/>
-                              <geom name="G10" size="0.0045 0.0197368" pos="0.0197368 0 0" quat="0.707107 0 -0.707107 0" type="capsule" friction="0.1 0.001 0.001" rgba="0 0 0 1"/>
-                              <plugin instance="composite"/>
-                              <body name="B_11" pos="0.0394737 0 0">
-                                <joint name="J_11" pos="0 0 0" type="ball" group="3" actuatorfrclimited="false" damping="0.001"/>
-                                <geom name="G11" size="0.0045 0.0197368" pos="0.0197368 0 0" quat="0.707107 0 -0.707107 0" type="capsule" friction="0.1 0.001 0.001" rgba="0 0 0 1"/>
-                                <plugin instance="composite"/>
-                                <body name="B_12" pos="0.0394737 0 0">
-                                  <joint name="J_12" pos="0 0 0" type="ball" group="3" actuatorfrclimited="false" damping="0.001"/>
-                                  <geom name="G12" size="0.0045 0.0197368" pos="0.0197368 0 0" quat="0.707107 0 -0.707107 0" type="capsule" friction="0.1 0.001 0.001" rgba="0 0 0 1"/>
-                                  <plugin instance="composite"/>
-                                  <body name="B_13" pos="0.0394737 0 0">
-                                    <joint name="J_13" pos="0 0 0" type="ball" group="3" actuatorfrclimited="false" damping="0.001"/>
-                                    <geom name="G13" size="0.0045 0.0197368" pos="0.0197368 0 0" quat="0.707107 0 -0.707107 0" type="capsule" friction="0.1 0.001 0.001" rgba="0 0 0 1"/>
-                                    <plugin instance="composite"/>
-                                    <body name="B_14" pos="0.0394737 0 0">
-                                      <joint name="J_14" pos="0 0 0" type="ball" group="3" actuatorfrclimited="false" damping="0.001"/>
-                                      <geom name="G14" size="0.0045 0.0197369" pos="0.0197369 0 0" quat="0.707107 0 -0.707107 0" type="capsule" friction="0.1 0.001 0.001" rgba="0 0 0 1"/>
-                                      <plugin instance="composite"/>
-                                      <body name="B_15" pos="0.0394737 0 0">
-                                        <joint name="J_15" pos="0 0 0" type="ball" group="3" actuatorfrclimited="false" damping="0.001"/>
-                                        <geom name="G15" size="0.0045 0.0197368" pos="0.0197368 0 0" quat="0.707107 0 -0.707107 0" type="capsule" friction="0.1 0.001 0.001" rgba="0 0 0 1"/>
-                                        <plugin instance="composite"/>
-                                        <body name="B_16" pos="0.0394737 0 0">
-                                          <joint name="J_16" pos="0 0 0" type="ball" group="3" actuatorfrclimited="false" damping="0.001"/>
-                                          <geom name="G16" size="0.0045 0.0197369" pos="0.0197369 0 0" quat="0.707107 0 -0.707107 0" type="capsule" friction="0.1 0.001 0.001" rgba="0 0 0 1"/>
-                                          <plugin instance="composite"/>
-                                          <body name="B_17" pos="0.0394737 0 0">
-                                            <joint name="J_17" pos="0 0 0" type="ball" group="3" actuatorfrclimited="false" damping="0.001"/>
-                                            <geom name="G17" size="0.0045 0.0197368" pos="0.0197368 0 0" quat="0.707107 0 -0.707107 0" type="capsule" friction="0.1 0.001 0.001" rgba="0 0 0 1"/>
-                                            <plugin instance="composite"/>
-                                            <body name="B_last" pos="0.0394737 0 0">
-                                              <joint name="J_last" pos="0 0 0" type="ball" group="3" actuatorfrclimited="false" damping="0.001"/>
-                                              <geom name="G18" size="0.0045 0.0197369" pos="0.0197369 0 0" quat="0.707107 0 -0.707107 0" type="capsule" friction="0.1 0.001 0.001" rgba="0 0 0 1"/>
-                                              <site name="S_last" pos="0.0394737 0 0" group="3"/>
-                                              <plugin instance="composite"/>
-                                            </body>
-                                          </body>
-                                        </body>
-                                      </body>
-                                    </body>
-                                  </body>
-                                </body>
-                              </body>
-                            </body>
-                          </body>
-                        </body>
-                      </body>
-                    </body>
-                  </body>
-                </body>
-              </body>
-            </body>
-          </body>
-        </body>
+        <flexcomp name="B" type="grid" dim="1" count="20 1 1"
+                  spacing="0.0394737 0.0394737 0.0394737"
+                  pos="0.015 -0.02 -0.575" quat="0 -0.707107 0 0.707107"
+                  radius="0.0045" mass="0.055" rgba="0 0 0 1">
+          <pin id="0"/>
+          <contact friction="0.1 0.001 0.001" selfcollide="auto"/>
+          <edge equality="true" damping="0.001"/>
+          <elasticity young="4e1" shear="1e2" damping="0.001"/>
+        </flexcomp>
       </body>
     </body>
   </worldbody>
-
-  <contact>
-    <exclude body1="B_first" body2="B_1"/>
-    <exclude body1="B_1" body2="B_2"/>
-    <exclude body1="B_2" body2="B_3"/>
-    <exclude body1="B_3" body2="B_4"/>
-    <exclude body1="B_4" body2="B_5"/>
-    <exclude body1="B_5" body2="B_6"/>
-    <exclude body1="B_6" body2="B_7"/>
-    <exclude body1="B_7" body2="B_8"/>
-    <exclude body1="B_8" body2="B_9"/>
-    <exclude body1="B_9" body2="B_10"/>
-    <exclude body1="B_10" body2="B_11"/>
-    <exclude body1="B_11" body2="B_12"/>
-    <exclude body1="B_12" body2="B_13"/>
-    <exclude body1="B_13" body2="B_14"/>
-    <exclude body1="B_14" body2="B_15"/>
-    <exclude body1="B_15" body2="B_16"/>
-    <exclude body1="B_16" body2="B_17"/>
-  </contact>
 
 </mujoco>

@@ -35,11 +35,11 @@ import numpy as np
 from numpy import typing as npt
 
 
-HOME_CTRL: npt.NDArray[float] = np.array(
+HOME_CTRL: npt.NDArray[float] = np.array(  # pyrefly: ignore[bad-specialization]
     [0.0, -0.96, 1.16, 0.0, -0.3, 0.0, 0.002]
 )
 HOME_CTRL.setflags(write=False)
-HOME_QPOS: npt.NDArray[float] = np.array(
+HOME_QPOS: npt.NDArray[float] = np.array(  # pyrefly: ignore[bad-specialization]
     [0.0, -0.959, 1.182, 0.0, -0.274, 0.0, 0.0082, 0.0082]
 )
 HOME_QPOS.setflags(write=False)
@@ -318,13 +318,13 @@ class AlohaTask(composer.Task):
   @classmethod
   def convert_gripper(
       cls,
-      gripper_value: npt.NDArray[float],
+      gripper_value: npt.NDArray[float],  # pyrefly: ignore[bad-specialization]
       from_name: str,
       to_name: str,
   ) -> float:
     from_limits = GRIPPER_LIMITS[from_name]
     to_limits = GRIPPER_LIMITS[to_name]
-    return (gripper_value - from_limits.close) / (
+    return (gripper_value - from_limits.close) / (  # pyrefly: ignore[unsupported-operation]
         from_limits.open - from_limits.close
     ) * (to_limits.open - to_limits.close) + to_limits.close
 
@@ -334,19 +334,19 @@ class AlohaTask(composer.Task):
       action: npt.ArrayLike,
       random_state: np.random.RandomState,
   ) -> None:
-    action_left = action[:7]
-    action_right = action[7:]
+    action_left = action[:7]  # pyrefly: ignore[bad-index]
+    action_right = action[7:]  # pyrefly: ignore[bad-index]
 
-    left_joints_new = action_left[:6]
-    right_joints_new = action_right[:6]
+    left_joints_new = action_left[:6]  # pyrefly: ignore[bad-index]
+    right_joints_new = action_right[:6]  # pyrefly: ignore[bad-index]
 
     np.copyto(physics.data.ctrl[:6], left_joints_new)
     np.copyto(physics.data.ctrl[7:13], right_joints_new)
 
     # Handle the gripper action. The gripper action is the same whether it's
     # delta actions or not.
-    left_gripper = action_left[6]
-    right_gripper = action_right[6]
+    left_gripper = action_left[6]  # pyrefly: ignore[bad-index]
+    right_gripper = action_right[6]  # pyrefly: ignore[bad-index]
 
     left_gripper_cmd = np.array([left_gripper])
     right_gripper_cmd = np.array([right_gripper])

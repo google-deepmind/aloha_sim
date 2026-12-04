@@ -111,9 +111,9 @@ class DiningPlaceInContainer(dining.Dining):
       container_pos = physics.data.xpos[container_body_idx]
       container_rot = physics.data.xquat[container_body_idx]
 
-      for container_oobb in object_set['overlap_boxes']:
+      for container_oobb in object_set['overlap_boxes']:  # pyrefly: ignore[not-iterable]
         container_oobb_ws = oobb_utils.transform_oobb(
-            container_oobb, container_pos, container_rot
+            container_oobb, container_pos, container_rot  # pyrefly: ignore[bad-argument-type]
         )
         if not any(
             oobb_utils.overlap_oobb_oobb(oobb, container_oobb_ws)

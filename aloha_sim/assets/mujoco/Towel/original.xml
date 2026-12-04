@@ -17,13 +17,14 @@ limitations under the License.
 <mujoco model="Towel">
 
   <compiler assetdir="meshes" texturedir="materials/textures"/>
-
+  <option solver="CG"/>
 
   <worldbody>
     <flexcomp name="towel" type="grid" pos="0 0 0"  euler="0 0 0" count="16 16 1" spacing="0.02 0.02 0.02"
-              radius="0.01" dim="2" rgba="1.0 0.5 0.5 1"> <edge equality="true" solref="0.002 5"/>
+              radius="0.008" dim="2" rgba="1.0 0.5 0.5 1">
+      <edge equality="true" solref="0.002 5"/>
       <contact solimp=".99 .999 .00001" friction="1.0 1.0" contype="0" conaffinity="0" vertcollide="true"/>
-      <elasticity young="6e1" poisson="0.1" thickness="2e-2" elastic2d="bend">
+      <elasticity young="6e1" poisson="0.1" thickness="2e-2" elastic2d="bend"/>
     </flexcomp>
   </worldbody>
 

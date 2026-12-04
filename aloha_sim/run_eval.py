@@ -70,7 +70,10 @@ def _append_task_instruction(
 ) -> dm_env.TimeStep:
   """Appends the task instruction to timestep observation."""
   new_observations = timestep.observation
-  new_observations.update({'instruction': np.array(instruction)})
+  new_observations.update({
+      'task_instruction': np.array(instruction),
+      'instruction': np.array(instruction),
+  })
   return timestep._replace(observation=new_observations)
 
 
@@ -137,16 +140,19 @@ def main(_):
   env_for_spec = dm_env_to_gdmr_env_wrapper.DmEnvToGdmrEnvWrapper(env_for_spec)
   timestep_spec = copy.deepcopy(env_for_spec.timestep_spec())
   assert isinstance(timestep_spec.observation, dict)
-  timestep_spec.observation.update({'instruction': specs.StringArray(shape=())})
+  timestep_spec.observation.update({
+      'task_instruction': specs.StringArray(shape=()),
+      'instruction': specs.StringArray(shape=()),
+  })
   env_for_spec.close()
 
   try:
     print('Creating policy...')
     policy = gemini_robotics_policy.GeminiRoboticsPolicy(
         serve_id=_SERVE_ID,
-        task_instruction_key='instruction',
-        image_observation_keys=_ALOHA_CAMERAS.keys(),
-        proprioceptive_observation_keys=_ALOHA_JOINTS.keys(),
+        task_instruction_key='task_instruction',
+        image_observation_keys=_ALOHA_CAMERAS.keys(),  # pyrefly: ignore[bad-argument-type]
+        proprioceptive_observation_keys=_ALOHA_JOINTS.keys(),  # pyrefly: ignore[bad-argument-type]
         min_replan_interval=25,
         inference_mode=constants.InferenceMode.SYNCHRONOUS,
         robotics_api_connection=constants.RoboticsApiConnectionType.LOCAL,

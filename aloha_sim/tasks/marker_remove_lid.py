@@ -46,7 +46,7 @@ class MarkerRemoveLid(marker.Marker):
   ) -> list[np.int64]:
     # element id could be an array or a single element.
     element_id = physics.bind(geom).element_id
-    return [element_id] if isinstance(element_id, int) else list(element_id)
+    return [element_id] if isinstance(element_id, int) else list(element_id)  # pyrefly: ignore[bad-return]
 
   def _get_all_elements_in_contact_with_prop(
       self, physics: mjcf.Physics, prop: composer.ModelWrapperEntity

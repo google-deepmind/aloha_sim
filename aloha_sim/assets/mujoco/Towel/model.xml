@@ -16,6 +16,7 @@ limitations under the License.
 
 <mujoco model="Towel_scene">
   <compiler angle="radian" meshdir="meshes/" texturedir="materials/textures/"/>
+  <option solver="CG"/>
 
   <worldbody>
     <body name="towel_0" pos="-0.15 -0.15 0">
@@ -23,1792 +24,1792 @@ limitations under the License.
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_1" pos="-0.15 -0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_2" pos="-0.15 -0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_3" pos="-0.15 -0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_4" pos="-0.15 -0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_5" pos="-0.15 -0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_6" pos="-0.15 -0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_7" pos="-0.15 -0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_8" pos="-0.15 0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_9" pos="-0.15 0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_10" pos="-0.15 0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_11" pos="-0.15 0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_12" pos="-0.15 0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_13" pos="-0.15 0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_14" pos="-0.15 0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_15" pos="-0.15 0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_16" pos="-0.13 -0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_17" pos="-0.13 -0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_18" pos="-0.13 -0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_19" pos="-0.13 -0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_20" pos="-0.13 -0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_21" pos="-0.13 -0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_22" pos="-0.13 -0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_23" pos="-0.13 -0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_24" pos="-0.13 0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_25" pos="-0.13 0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_26" pos="-0.13 0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_27" pos="-0.13 0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_28" pos="-0.13 0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_29" pos="-0.13 0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_30" pos="-0.13 0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_31" pos="-0.13 0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_32" pos="-0.11 -0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_33" pos="-0.11 -0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_34" pos="-0.11 -0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_35" pos="-0.11 -0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_36" pos="-0.11 -0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_37" pos="-0.11 -0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_38" pos="-0.11 -0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_39" pos="-0.11 -0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_40" pos="-0.11 0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_41" pos="-0.11 0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_42" pos="-0.11 0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_43" pos="-0.11 0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_44" pos="-0.11 0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_45" pos="-0.11 0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_46" pos="-0.11 0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_47" pos="-0.11 0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_48" pos="-0.09 -0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_49" pos="-0.09 -0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_50" pos="-0.09 -0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_51" pos="-0.09 -0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_52" pos="-0.09 -0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_53" pos="-0.09 -0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_54" pos="-0.09 -0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_55" pos="-0.09 -0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_56" pos="-0.09 0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_57" pos="-0.09 0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_58" pos="-0.09 0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_59" pos="-0.09 0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_60" pos="-0.09 0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_61" pos="-0.09 0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_62" pos="-0.09 0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_63" pos="-0.09 0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_64" pos="-0.07 -0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_65" pos="-0.07 -0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_66" pos="-0.07 -0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_67" pos="-0.07 -0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_68" pos="-0.07 -0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_69" pos="-0.07 -0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_70" pos="-0.07 -0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_71" pos="-0.07 -0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_72" pos="-0.07 0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_73" pos="-0.07 0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_74" pos="-0.07 0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_75" pos="-0.07 0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_76" pos="-0.07 0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_77" pos="-0.07 0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_78" pos="-0.07 0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_79" pos="-0.07 0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_80" pos="-0.05 -0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_81" pos="-0.05 -0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_82" pos="-0.05 -0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_83" pos="-0.05 -0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_84" pos="-0.05 -0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_85" pos="-0.05 -0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_86" pos="-0.05 -0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_87" pos="-0.05 -0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_88" pos="-0.05 0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_89" pos="-0.05 0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_90" pos="-0.05 0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_91" pos="-0.05 0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_92" pos="-0.05 0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_93" pos="-0.05 0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_94" pos="-0.05 0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_95" pos="-0.05 0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_96" pos="-0.03 -0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_97" pos="-0.03 -0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_98" pos="-0.03 -0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_99" pos="-0.03 -0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_100" pos="-0.03 -0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_101" pos="-0.03 -0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_102" pos="-0.03 -0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_103" pos="-0.03 -0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_104" pos="-0.03 0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_105" pos="-0.03 0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_106" pos="-0.03 0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_107" pos="-0.03 0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_108" pos="-0.03 0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_109" pos="-0.03 0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_110" pos="-0.03 0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_111" pos="-0.03 0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_112" pos="-0.01 -0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_113" pos="-0.01 -0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_114" pos="-0.01 -0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_115" pos="-0.01 -0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_116" pos="-0.01 -0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_117" pos="-0.01 -0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_118" pos="-0.01 -0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_119" pos="-0.01 -0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_120" pos="-0.01 0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_121" pos="-0.01 0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_122" pos="-0.01 0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_123" pos="-0.01 0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_124" pos="-0.01 0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_125" pos="-0.01 0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_126" pos="-0.01 0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_127" pos="-0.01 0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_128" pos="0.01 -0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_129" pos="0.01 -0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_130" pos="0.01 -0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_131" pos="0.01 -0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_132" pos="0.01 -0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_133" pos="0.01 -0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_134" pos="0.01 -0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_135" pos="0.01 -0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_136" pos="0.01 0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_137" pos="0.01 0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_138" pos="0.01 0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_139" pos="0.01 0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_140" pos="0.01 0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_141" pos="0.01 0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_142" pos="0.01 0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_143" pos="0.01 0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_144" pos="0.03 -0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_145" pos="0.03 -0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_146" pos="0.03 -0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_147" pos="0.03 -0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_148" pos="0.03 -0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_149" pos="0.03 -0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_150" pos="0.03 -0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_151" pos="0.03 -0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_152" pos="0.03 0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_153" pos="0.03 0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_154" pos="0.03 0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_155" pos="0.03 0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_156" pos="0.03 0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_157" pos="0.03 0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_158" pos="0.03 0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_159" pos="0.03 0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_160" pos="0.05 -0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_161" pos="0.05 -0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_162" pos="0.05 -0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_163" pos="0.05 -0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_164" pos="0.05 -0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_165" pos="0.05 -0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_166" pos="0.05 -0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_167" pos="0.05 -0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_168" pos="0.05 0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_169" pos="0.05 0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_170" pos="0.05 0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_171" pos="0.05 0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_172" pos="0.05 0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_173" pos="0.05 0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_174" pos="0.05 0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_175" pos="0.05 0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_176" pos="0.07 -0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_177" pos="0.07 -0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_178" pos="0.07 -0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_179" pos="0.07 -0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_180" pos="0.07 -0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_181" pos="0.07 -0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_182" pos="0.07 -0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_183" pos="0.07 -0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_184" pos="0.07 0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_185" pos="0.07 0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_186" pos="0.07 0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_187" pos="0.07 0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_188" pos="0.07 0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_189" pos="0.07 0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_190" pos="0.07 0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_191" pos="0.07 0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_192" pos="0.09 -0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_193" pos="0.09 -0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_194" pos="0.09 -0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_195" pos="0.09 -0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_196" pos="0.09 -0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_197" pos="0.09 -0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_198" pos="0.09 -0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_199" pos="0.09 -0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_200" pos="0.09 0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_201" pos="0.09 0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_202" pos="0.09 0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_203" pos="0.09 0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_204" pos="0.09 0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_205" pos="0.09 0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_206" pos="0.09 0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_207" pos="0.09 0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_208" pos="0.11 -0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_209" pos="0.11 -0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_210" pos="0.11 -0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_211" pos="0.11 -0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_212" pos="0.11 -0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_213" pos="0.11 -0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_214" pos="0.11 -0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_215" pos="0.11 -0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_216" pos="0.11 0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_217" pos="0.11 0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_218" pos="0.11 0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_219" pos="0.11 0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_220" pos="0.11 0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_221" pos="0.11 0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_222" pos="0.11 0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_223" pos="0.11 0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_224" pos="0.13 -0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_225" pos="0.13 -0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_226" pos="0.13 -0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_227" pos="0.13 -0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_228" pos="0.13 -0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_229" pos="0.13 -0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_230" pos="0.13 -0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_231" pos="0.13 -0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_232" pos="0.13 0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_233" pos="0.13 0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_234" pos="0.13 0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_235" pos="0.13 0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_236" pos="0.13 0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_237" pos="0.13 0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_238" pos="0.13 0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_239" pos="0.13 0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_240" pos="0.15 -0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_241" pos="0.15 -0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_242" pos="0.15 -0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_243" pos="0.15 -0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_244" pos="0.15 -0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_245" pos="0.15 -0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_246" pos="0.15 -0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_247" pos="0.15 -0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_248" pos="0.15 0.01 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_249" pos="0.15 0.03 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_250" pos="0.15 0.05 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_251" pos="0.15 0.07 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_252" pos="0.15 0.09 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_253" pos="0.15 0.11 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_254" pos="0.15 0.13 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
     <body name="towel_255" pos="0.15 0.15 0">
       <inertial pos="0 0 0" mass="0.00390625" diaginertia="6.51042e-08 6.51042e-08 6.51042e-08"/>
       <joint pos="0 0 0" axis="1 0 0" type="slide"/>
       <joint pos="0 0 0" axis="0 1 0" type="slide"/>
       <joint pos="0 0 0" axis="0 0 1" type="slide"/>
-      <geom size="0.01" group="4"/>
+      <geom size="0.008" group="4"/>
     </body>
   </worldbody>
 
