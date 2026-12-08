@@ -40,6 +40,7 @@ No additional restrictions: You may not apply legal terms or technological measu
   </asset>
 
   <default>
+    <mesh maxhullvert="64"/>
     <default class="Don_Franciscos_Gourmet_Coffee_Medium_Decaf_100_Colombian_12_oz_340_g">
       <default class="visual_Don_Franciscos_Gourmet_Coffee_Medium_Decaf_100_Colombian_12_oz_340_g">
         <geom type="mesh" group="2" density="200" contype="0" conaffinity="0" material="texture"/>

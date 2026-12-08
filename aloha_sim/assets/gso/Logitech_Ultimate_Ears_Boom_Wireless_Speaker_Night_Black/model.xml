@@ -32,6 +32,7 @@ No additional restrictions: You may not apply legal terms or technological measu
   </asset>
 
   <default>
+    <mesh maxhullvert="64"/>
     <default class="Logitech_Ultimate_Ears_Boom_Wireless_Speaker_Night_Black">
       <default class="visual_Logitech_Ultimate_Ears_Boom_Wireless_Speaker_Night_Black">
         <geom type="mesh" group="2" density="200" contype="0" conaffinity="0" material="texture"/>

@@ -53,6 +53,7 @@ No additional restrictions: You may not apply legal terms or technological measu
   </asset>
 
   <default>
+    <mesh maxhullvert="64"/>
     <default class="OXO_Soft_Works_Can_Opener_SnapLock">
       <default class="visual_OXO_Soft_Works_Can_Opener_SnapLock">
         <geom type="mesh" group="2" density="200" contype="0" conaffinity="0" material="texture"/>

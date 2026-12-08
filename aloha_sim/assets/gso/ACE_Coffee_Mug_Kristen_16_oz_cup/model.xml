@@ -75,6 +75,7 @@ No additional restrictions: You may not apply legal terms or technological measu
   </asset>
 
   <default>
+    <mesh maxhullvert="64"/>
     <default class="ACE_Coffee_Mug_Kristen_16_oz_cup">
       <default class="visual_ACE_Coffee_Mug_Kristen_16_oz_cup">
         <geom type="mesh" group="2" density="200" contype="0" conaffinity="0" material="texture"/>

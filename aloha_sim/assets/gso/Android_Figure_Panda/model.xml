@@ -54,6 +54,7 @@ No additional restrictions: You may not apply legal terms or technological measu
   </asset>
 
   <default>
+    <mesh maxhullvert="64"/>
     <default class="Android_Figure_Panda">
       <default class="visual_Android_Figure_Panda">
         <geom type="mesh" group="2" density="200" contype="0" conaffinity="0" material="texture"/>

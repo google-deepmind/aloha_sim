@@ -41,6 +41,7 @@ No additional restrictions: You may not apply legal terms or technological measu
   </asset>
 
   <default>
+    <mesh maxhullvert="64"/>
     <default class="SCHOOL_BUS">
       <default class="visual_SCHOOL_BUS">
         <geom type="mesh" group="2" density="200" contype="0" conaffinity="0" material="texture"/>

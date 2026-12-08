@@ -32,6 +32,7 @@ No additional restrictions: You may not apply legal terms or technological measu
   </asset>
 
   <default>
+    <mesh maxhullvert="64"/>
     <default class="Seagate_1TB_Backup_Plus_portable_drive_Blue">
       <default class="visual_Seagate_1TB_Backup_Plus_portable_drive_Blue">
         <geom type="mesh" group="2" density="200" contype="0" conaffinity="0" material="texture"/>

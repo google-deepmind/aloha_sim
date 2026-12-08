@@ -33,6 +33,7 @@ No additional restrictions: You may not apply legal terms or technological measu
   </asset>
 
   <default>
+    <mesh maxhullvert="64"/>
     <default class="Nescafe_Tasters_Choice_Instant_Coffee_Decaf_House_Blend_Light_7_oz">
       <default class="visual_Nescafe_Tasters_Choice_Instant_Coffee_Decaf_House_Blend_Light_7_oz">
         <geom type="mesh" group="2" density="200" contype="0" conaffinity="0" material="texture"/>

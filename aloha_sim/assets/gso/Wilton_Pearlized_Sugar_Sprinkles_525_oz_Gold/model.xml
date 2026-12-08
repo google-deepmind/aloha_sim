@@ -37,6 +37,7 @@ No additional restrictions: You may not apply legal terms or technological measu
   </asset>
 
   <default>
+    <mesh maxhullvert="64"/>
     <default class="Wilton_Pearlized_Sugar_Sprinkles_525_oz_Gold">
       <default class="visual_Wilton_Pearlized_Sugar_Sprinkles_525_oz_Gold">
         <geom type="mesh" group="2" density="200" contype="0" conaffinity="0" material="texture"/>

@@ -55,6 +55,7 @@ No additional restrictions: You may not apply legal terms or technological measu
   </asset>
 
   <default>
+    <mesh maxhullvert="64"/>
     <default class="010_potted_meat_can">
       <default class="visual_010_potted_meat_can">
         <geom type="mesh" group="2" density="200" contype="0" conaffinity="0" material="texture"/>

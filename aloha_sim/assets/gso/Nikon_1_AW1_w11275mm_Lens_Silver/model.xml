@@ -35,6 +35,7 @@ No additional restrictions: You may not apply legal terms or technological measu
   </asset>
 
   <default>
+    <mesh maxhullvert="64"/>
     <default class="Nikon_1_AW1_w11275mm_Lens_Silver">
       <default class="visual_Nikon_1_AW1_w11275mm_Lens_Silver">
         <geom type="mesh" group="2" density="200" contype="0" conaffinity="0" material="texture"/>

@@ -68,6 +68,7 @@ No additional restrictions: You may not apply legal terms or technological measu
   </asset>
 
   <default>
+    <mesh maxhullvert="64"/>
     <default class="Kotobuki_Saucer_Dragon_Fly">
       <default class="visual_Kotobuki_Saucer_Dragon_Fly">
         <geom type="mesh" group="2" density="200" contype="0" conaffinity="0" material="texture"/>

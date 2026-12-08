@@ -42,6 +42,7 @@ No additional restrictions: You may not apply legal terms or technological measu
   </asset>
 
   <default>
+    <mesh maxhullvert="64"/>
     <default class="3M_Vinyl_Tape_Green_1_x_36_yd">
       <default class="visual_3M_Vinyl_Tape_Green_1_x_36_yd">
         <geom type="mesh" group="2" density="200" contype="0" conaffinity="0" material="texture"/>

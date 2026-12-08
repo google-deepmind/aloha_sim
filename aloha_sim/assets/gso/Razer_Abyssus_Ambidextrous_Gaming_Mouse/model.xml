@@ -61,6 +61,7 @@ No additional restrictions: You may not apply legal terms or technological measu
   </asset>
 
   <default>
+    <mesh maxhullvert="64"/>
     <default class="Razer_Abyssus_Ambidextrous_Gaming_Mouse">
       <default class="visual_Razer_Abyssus_Ambidextrous_Gaming_Mouse">
         <geom type="mesh" group="2" density="200" contype="0" conaffinity="0" material="texture"/>
